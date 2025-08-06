@@ -144,3 +144,125 @@ a:hover {
 .hamburger-icon span:first-child {
     transform: none;
 }
+
+/* SECTIONS */
+
+section {
+    padding-top: 4vh;
+    height: 96vh;
+    margin: 0 10rem;
+    box-sizing: border-box;
+    min-height: ffit-content;
+}
+
+.section-container {
+    display: flex;
+}
+
+
+/* PROFILE SECTIOON */
+
+#profile {
+    display: flex;
+    justify-content: center;
+    gap: 5rem;
+    height: 80vh;
+}
+
+.section__pic-container {
+    display: flex;
+    height: 400px;
+    width: 400px;
+    margin: auto 0;
+}
+
+.section__text {
+   align-self: center;
+   text-align: center;
+}
+
+.section__text p {
+    font-weight: 600;
+}
+
+
+.section__text p1 {
+    text-align: center;
+}
+
+.section__text p2 {
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+    color: black;
+}
+
+.title {
+    font-size: 3rem;
+    text-align: center;
+}
+
+#socials-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 1rem;
+}
+
+/* ICONS */
+
+.icon {
+    cursor: pointer;
+    height: 2rem;
+}
+
+/* BUTTONS */
+
+.btn-sontainer {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.btn {
+    font-weight: 600;
+    transition: all 300ms ease;
+    padding: 1rem;
+    width: 8rem;
+    border-radius: 2rem;
+}
+
+.btn-color-1, 
+.btn-color-2 {
+    border: rgb(53,53,53) 0.1rem solid;
+}
+
+.btn-color-1 {
+    background: black;
+    color: white;
+    border: rgb(53,53,53) 0.1rem solid;
+}
+
+.btn-color-1:hover {
+    background: #111;
+    color: white;
+    border: rgb(53,53,53) 0.1rem solid;
+}
+
+.btn-color-2 {
+    background: white;
+    color: black;
+    border: rgb(53,53,53) 0.1rem solid;
+}
+
+.btn-color-2:hover {
+    background: black;
+    color: white;
+    border: rgb(255,255,255) 0.1rem solid;
+}
+
+.btn-container {
+    gap: 1rem;
+}
+
+
+
