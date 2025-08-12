@@ -1,3 +1,29 @@
+#experience .section__text__p1 {
+    text-align: center;
+    display: block;
+    font-size: large;
+}
+.experience-containers {
+    display: flex;
+    gap: 2rem;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+}
+
+.experience-container {
+    flex: 1;
+    background: white;
+    border-radius: 2rem;
+    border: none !important;
+    text-align: left;
+    padding: 1rem;
+}
+
+.experience-container .icon {
+    width: 2rem;
+    height: 2rem;
+    margin-bottom: 0.5rem;
+}
 /* General */
 
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap');
@@ -176,6 +202,10 @@ section {
     margin: auto 0;
 }
 
+
+
+
+
 .section__text {
    align-self: center;
    text-align: center;
@@ -190,10 +220,10 @@ section {
     text-align: center;
 }
 
-.section__text p2 {
-    font-size: 2.5rem;
+.section__text__p2 {
+    font-size: 2rem;
     margin-bottom: 1rem;
-    color: black;
+    color: rgb(85,85,85);
 }
 
 .title {
@@ -213,6 +243,13 @@ section {
 .icon {
     cursor: pointer;
     height: 2rem;
+    width: 2rem;
+    margin: 0 0.5rem;
+    transition: transform 0.2s;
+}
+
+.icon:hover {
+    transform: scale(1.1);
 }
 
 /* BUTTONS */
@@ -263,6 +300,79 @@ section {
 .btn-container {
     gap: 1rem;
 }
+
+.about-pic {
+    width: 500px;
+    height: auto;
+    border-radius: 1rem;
+    object-fit: cover;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+#about .section__text__p1 {
+    text-align: center;
+    display: block;
+}
+
+
+/* ABOUT SECTION */
+
+#about {
+    position: relative;
+}
+
+ .about-containers {
+    gap: 2rem;
+    margin-bottom: 2rem;
+    margin-top: 2rem;
+}
+
+ .about-details-container {
+    justify-content: center;
+    flex-direction: column;
+}
+
+.about-containers,
+  .about-details-container {
+    display: flex;
+}
+
+    
+.about-pic {
+    border-radius: 2rem;
+}
+
+.arrow {
+    position: absolute;
+    right: -5rem;
+    bottom: 2.5rem;
+}
+
+.details-container {
+    padding: 1rem;
+    flex: 1;
+    background: white;
+    border-radius: 2rem;
+    border: rgb(53, 53, 53) 0.1rem solid;
+    border-color: rgb(163, 163, 163);
+    text-align: center;
+}
+
+
+.section-container {
+    gap: 2rem;
+    height: 80%;
+}
+
+.section__pic-container {
+    height: 400px;
+    width: 400px;
+    margin: auto 0;
+}
+
+
+
+
 
 
 
