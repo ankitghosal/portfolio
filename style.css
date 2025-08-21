@@ -1,3 +1,62 @@
+#contact .icon[alt*="Linkedin"] {
+    border: none !important;
+}
+/* Center headings for contact and get-in-touch sections */
+#contact .section__text__p1, #contact .title {
+    margin-top: 3rem;
+    text-align: center;
+}
+#get-in-touch .section__text__p1, #get-in-touch .title {
+    margin-top: 3rem;
+    text-align: center;
+}
+#projects .section__text__p1 {
+    text-align: center;
+}
+
+
+.projects-flex-container {
+    display: flex;
+    gap: 1.2rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+    width: 100vw;
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.project-card {
+    background: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    border: rgb(53, 53, 53) 0.1rem solid;
+    border-color: rgb(163, 163, 163);
+    padding: 1.5rem 1rem 1.5rem 1rem;
+    width: 30%;
+    min-width: 280px;
+    max-width: 400px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    box-sizing: border-box;
+}
+.project-img {
+    width: 100%;
+    height: 50px;
+#projects .section__text__p1 {
+    text-align: center;
+    display: block;
+}
+    object-fit: cover;
+    border-radius: 0.7rem;
+    margin-bottom: 1rem;
+}
+#Projects .section__text__p1 {
+    text-align: center;
+    display: block;
+}
 #experience .section__text__p1 {
     text-align: center;
     display: block;
@@ -14,9 +73,10 @@
     flex: 1;
     background: white;
     border-radius: 2rem;
-    border: none !important;
-    text-align: left;
-    padding: 1rem;
+    border: rgb(53, 53, 53) 0.1rem solid;
+    border-color: rgb(163, 163, 163);
+    text-align: center;
+    padding: 1.5rem;
 }
 
 .experience-container .icon {
@@ -81,7 +141,7 @@ a:hover {
     color: grey;
     text-decoration: underline;
     text-underline-offset: 1rem;
-    text-decoration-color: rgb(181,,181,181);
+    text-decoration-color: rgb(181,181,181);
 }
 
 .logo {
@@ -175,7 +235,7 @@ a:hover {
 
 section {
     padding-top: 4vh;
-    height: 96vh;
+        height: 96vh;
     margin: 0 10rem;
     box-sizing: border-box;
     min-height: ffit-content;
@@ -240,12 +300,14 @@ section {
 
 /* ICONS */
 
+/* Remove border from all icons by default */
 .icon {
     cursor: pointer;
     height: 2rem;
     width: 2rem;
     margin: 0 0.5rem;
     transition: transform 0.2s;
+    border: none;
 }
 
 .icon:hover {
@@ -280,9 +342,9 @@ section {
 }
 
 .btn-color-1:hover {
-    background: #111;
-    color: white;
-    border: rgb(53,53,53) 0.1rem solid;
+        width: 160px;
+        min-width: 130px;
+        max-width: 180px;
 }
 
 .btn-color-2 {
@@ -371,8 +433,124 @@ section {
 }
 
 
+/* EXPERIENCE SECTION */
+
+#experience {
+    position: relative;
+}   
+
+.experience-sub-title {
+    color: rgb(85,85,85);
+    font-size: 1.75rem;
+    font-weight: 600;
+    margin-bottom: 2rem;
+}
+
+.experience-detail-cotainer {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+}
+
+
+.article-container {
+    display: flex;
+    text-align: initial;
+    flex-wrap: wrap;
+    flex-direction: row;
+    gap: 2rem;
+    justify-content: space-around;
+}
+
+article {
+    display: flex;
+    width: 10rem;
+    justify-content: space-around;
+    gap: 0.5rem;
+}
+
+article.icon {
+    cursor: default;
+}
+
+
+/* PROJECTS SECTION */
+
+#projects {
+    position: relative;
+}
+
+.color-container {
+    border-color: rgb(163, 163, 163);
+    background: rgb(250,250,250);
+}
+
+.project-img {
+    border-radius: 2rem;
+    width: 90%;
+    height: 90%;
+}
+
+.project-title {
+    margin: 1rem;
+    color: black;
+}
+
+.project-btn {
+    color: black;
+    border-color: rgb(163,163,163);
+}
 
 
 
+/* CONTACT SECTION */
 
+#contact {
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    height: 70vh;
+}
+
+.contact-info-upper-container {
+    display: flex;
+    justify-content: center;
+    border-radius: 2rem;
+    border: none;
+    background: (250,250,250);
+    margin: 2rem auto;
+    padding: 0.5rem;
+}
+
+.contact-info-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 0.5rem;
+    margin: 1rem;
+}
+
+.contact-info-container p {
+    font-size: larger;
+}
+
+.contact-icon {
+    cursor: default;
+}
+
+.email-icon {
+    height: 2.5rem;
+}
+
+
+/* FOOTER SECTION */
+
+footer {
+    height: 26vh;
+    margin: 0 1rem;
+}
+
+footer p {
+    text-align: center;
+}
 
